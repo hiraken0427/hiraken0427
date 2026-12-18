@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 - Originally from Yokohama, Kanagawa, Japan <br>
 - Chuo Univ. Yokohama High (focused on STEM, Class of '22) <br>
 - Bachelor of Science in Electrical, Electronic & Communication Engineering from Chuo Univ. ('26) <br>
-- Currently working as a digital manufacturing engineer in the semiconductor and automotive sectors. <br>
+- Currently working as a manufacturing systems engineer in the semiconductor and auto industries. <br>
 - I’m a big fan of PC games and music, especially bass and music production. <br>
 
 ---
