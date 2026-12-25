@@ -1,0 +1,43 @@
+name: Update Apple Music card
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [dev, main]
+    paths:
+      - .github/scripts/apple_music.py
+      - .github/workflows/apple-music.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme-push
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Render the latest track
+        run: |
+          python3 .github/scripts/apple_music.py 2>error.log || {
+            echo "::error::$(tail -n 1 error.log)"
+            exit 1
+          }
+      - name: Commit the card only when it changes
+        run: |
+          git add -- apple-music.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the latest Apple Music track"
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
