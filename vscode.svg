@@ -3,7 +3,7 @@
   <rect x="16" y="8" width="48" height="48" rx="5" fill="#2b3035"/>
   <path d="M34 26l-6 6 6 6m12-12 6 6-6 6m-4-15-4 18" fill="none" stroke="#7aa2f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <g font-family="Segoe UI, Arial, sans-serif">
-    <text x="80" y="27" fill="#c0caf5" font-size="14" font-weight="bold">Coding Actively</text>
-    <text x="80" y="48" fill="#9aa5ce" font-size="12">JSON</text>
+    <text x="80" y="37" fill="#c0caf5" font-size="14" font-weight="bold">Status Unavailable</text>
+    
   </g>
 </svg>
