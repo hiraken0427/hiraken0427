@@ -24,7 +24,7 @@ def status(data):
     if root.tag != "{http://www.w3.org/2000/svg}svg":
         raise ValueError("Unexpected widget format")
     lines = [" ".join(t.itertext()).strip().casefold()
-             for t in root.iter("{*}text")]
+             for t in root.findall("./{*}text")]
     if "coding actively" in lines:
         for line in lines:
             fields = re.split(r"\s*[•·|]\s*", line)
@@ -34,6 +34,7 @@ def status(data):
     if any(line in ("idle", "offline", "not coding", "currently idle",
                     "not coding right now", "away", "coding idle") for line in lines):
         return "Not Coding", ""
+    print(f"::warning::Unrecognized widget layout ({len(lines)} text elements)")
     return "Status Unavailable", ""
 
 
