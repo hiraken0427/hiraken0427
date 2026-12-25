@@ -4,6 +4,6 @@
     @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
   </style>
   <text x="0" y="17">Discord</text>
-  <text x="325" y="17">VS Code</text>
-  <text x="650" y="17">Apple Music</text>
+  <text x="302" y="17">VS Code</text>
+  <text x="637" y="17">Apple Music</text>
 </svg>
