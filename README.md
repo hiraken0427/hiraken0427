@@ -15,9 +15,9 @@
 ### status
 <p align="left">
   <img src="./status-labels.svg" width="100%" alt="Discord · VS Code · Apple Music" /><br />
-  <a href="https://discord.com/users/502850551596449793"><img src="https://lanyard.cnrad.dev/api/502850551596449793?theme=dark&amp;hideActivity=true" width="32%" align="top" alt="Discord" /></a>
-  <a href="https://readmewidgets.dev/hiraken0427/nowcoding?open"><img src="https://readmewidgets.dev/hiraken0427/nowcoding?v=1" width="32%" align="top" alt="VS Code" /></a>
-  <a href="https://www.last.fm/user/hiraken0427"><img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=hiraken0427&amp;count=1&amp;header=0&amp;width=320&amp;radius=8&amp;bg_color=1a1b26&amp;accent_color=fa4664" width="32%" align="top" alt="Apple Music · Latest track on Last.fm" /></a>
+  <a href="https://discord.com/users/502850551596449793"><img src="https://lanyard.cnrad.dev/api/502850551596449793?theme=dark&amp;hideActivity=true" width="32%" height="64" align="top" alt="Discord" /></a>
+  <a href="https://readmewidgets.dev/hiraken0427/nowcoding?open"><img src="https://readmewidgets.dev/hiraken0427/nowcoding?v=1" width="32%" height="64" align="top" alt="VS Code" /></a>
+  <a href="https://www.last.fm/user/hiraken0427"><img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=hiraken0427&amp;count=1&amp;header=0&amp;width=320&amp;radius=8&amp;bg_color=1a1b26&amp;accent_color=fa4664" width="32%" height="64" align="top" alt="Apple Music · Latest track on Last.fm" /></a>
 </p>
 
 ---
