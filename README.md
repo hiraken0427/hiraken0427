@@ -12,6 +12,15 @@
 - I’m a big fan of PC games and music, especially bass and music production. <br>
 
 ---
+### status
+<p align="left">
+  Discord &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &ensp; VSCode
+  
+  <a href="https://discord.com/users/502850551596449793"><img src="https://lanyard.cnrad.dev/api/502850551596449793?theme=dark&hideActivity=true" height="64" alt="Discord" /></a> &emsp; &emsp;
+  <a href="https://readmewidgets.dev/hiraken0427/nowcoding?open"><img src="https://readmewidgets.dev/hiraken0427/nowcoding?v=1" height="64" alt="VS Code" /></a>
+</p>
+
+---
 
 ### Tech Stack
 
