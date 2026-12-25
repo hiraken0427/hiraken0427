@@ -14,10 +14,13 @@
 ---
 ### status
 <p align="left">
-  Discord &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &emsp; &ensp; VSCode
+  Discord
   
-  <a href="https://discord.com/users/502850551596449793"><img src="https://lanyard.cnrad.dev/api/502850551596449793?theme=dark&hideActivity=true" height="64" alt="Discord" /></a> &emsp; &emsp;
-  <a href="https://readmewidgets.dev/hiraken0427/nowcoding?open"><img src="https://readmewidgets.dev/hiraken0427/nowcoding?v=1" height="64" alt="VS Code" /></a>
+  <a href="https://discord.com/users/502850551596449793"><img src="https://lanyard.cnrad.dev/api/502850551596449793?theme=dark&hideActivity=true" width="320" alt="Discord" /></a>
+
+  VSCode
+  
+  <a href="https://readmewidgets.dev/hiraken0427/nowcoding?open"><img src="https://readmewidgets.dev/hiraken0427/nowcoding?v=1" width="320" alt="VSCode" /></a>
 </p>
 
 ---
