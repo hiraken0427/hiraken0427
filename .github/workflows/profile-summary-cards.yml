@@ -38,6 +38,9 @@ jobs:
                   UTC_OFFSET: 9
                   AUTO_PUSH: false
 
+            - name: Build wide and narrow layouts
+              run: python3 .github/scripts/stats_layout.py
+
             - name: Commit and Push
               shell: bash
               run: |

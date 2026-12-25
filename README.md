@@ -56,24 +56,21 @@ Windows, macOS, Linux
 ### GitHub Stats
 
 <p align="center">
-  <img width="730" src="https://raw.githubusercontent.com/hiraken0427/hiraken0427/main/profile-summary-card-output/tokyonight/0-profile-details.svg" />
-</p>
-
-<p align="center">
-  <img width="360" src="https://raw.githubusercontent.com/hiraken0427/hiraken0427/main/profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
-  <img width="360" src="https://raw.githubusercontent.com/hiraken0427/hiraken0427/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
-</p>
-
-<p align="center">
-  <img width="360" src="https://raw.githubusercontent.com/hiraken0427/hiraken0427/main/profile-summary-card-output/tokyonight/3-stats.svg" />
-  <img width="360" src="https://raw.githubusercontent.com/hiraken0427/hiraken0427/main/profile-summary-card-output/tokyonight/4-productive-time.svg" />
+  <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub profile details" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" width="730" />
-    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-season-animate.svg" width="730" />
-    <img alt="github profile contributions chart" src="profile-3d-contrib/profile-season-animate.svg" width="730" />
+    <source media="(max-width: 720px)" srcset="./profile-summary-card-output/tokyonight/stats-narrow.svg" />
+    <img width="100%" src="./profile-summary-card-output/tokyonight/stats-wide.svg" alt="Languages by repository and commit, GitHub statistics and productive time" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-season-animate.svg" width="100%" />
+    <img alt="github profile contributions chart" src="profile-3d-contrib/profile-season-animate.svg" width="100%" />
   </picture>
 </p>
 
