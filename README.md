@@ -12,17 +12,6 @@
 - I’m a big fan of PC games and music, especially bass and music production. <br>
 
 ---
-### status
-<p align="left">
-  <img src="./status-labels/discord.svg" width="29.74%" height="32" align="top" alt="Discord" />
-  <img src="./status-labels/vscode.svg" width="33%" height="32" align="top" alt="VS Code" />
-  <img src="./status-labels/apple-music.svg" width="33.825%" height="32" align="top" alt="Apple Music" /><br />
-  <a href="https://discord.com/users/502850551596449793"><img src="https://lanyard.cnrad.dev/api/502850551596449793?theme=dark&amp;bg=1a1b26&amp;hideActivity=true" width="29.74%" height="64" align="top" alt="Discord" /></a>
-  <a href="https://readmewidgets.dev/hiraken0427/nowcoding?open"><img src="https://readmewidgets.dev/hiraken0427/nowcoding?v=1" width="33%" height="64" align="top" alt="VS Code" /></a>
-  <a href="https://www.last.fm/user/hiraken0427"><img src="./apple-music.svg" width="33.825%" height="64" align="top" alt="Apple Music · Latest track on Last.fm" /></a>
-</p>
-
----
 
 ### Tech Stack
 
@@ -90,7 +79,19 @@ Windows, macOS, Linux
 
 ---
 
-### Links
+### Current Activity
+<p align="left">
+  <img src="./status-labels/discord.svg" width="29.74%" height="32" align="top" alt="Discord" />
+  <img src="./status-labels/vscode.svg" width="33%" height="32" align="top" alt="VS Code" />
+  <img src="./status-labels/apple-music.svg" width="33.825%" height="32" align="top" alt="Apple Music" /><br />
+  <a href="https://discord.com/users/502850551596449793"><img src="https://lanyard.cnrad.dev/api/502850551596449793?theme=dark&amp;bg=1a1b26&amp;hideActivity=true" width="29.74%" height="64" align="top" alt="Discord" /></a>
+  <a href="https://readmewidgets.dev/hiraken0427/nowcoding?open"><img src="https://readmewidgets.dev/hiraken0427/nowcoding?v=1" width="33%" height="64" align="top" alt="VS Code" /></a>
+  <a href="https://www.last.fm/user/hiraken0427"><img src="./apple-music.svg" width="33.825%" height="64" align="top" alt="Apple Music · Latest track on Last.fm" /></a>
+</p>
+
+---
+
+### Find Me Online
 
 𝕏 (Twitter)
 <a href="https://www.twitter.com/hiraken_bass"><img align="right" alt="twitter" src="https://img.shields.io/twitter/follow/hiraken_bass?style=social"></a>
