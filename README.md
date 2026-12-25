@@ -85,7 +85,7 @@ Windows, macOS, Linux
   <img src="./status-labels/vscode.svg" width="33%" height="32" align="top" alt="VS Code" />
   <img src="./status-labels/apple-music.svg" width="33.825%" height="32" align="top" alt="Apple Music" /><br />
   <a href="https://discord.com/users/502850551596449793"><img src="https://lanyard.cnrad.dev/api/502850551596449793?theme=dark&amp;bg=1a1b26&amp;hideActivity=true" width="29.74%" height="64" align="top" alt="Discord" /></a>
-  <a href="https://readmewidgets.dev/hiraken0427/nowcoding?open"><img src="https://readmewidgets.dev/hiraken0427/nowcoding?v=1" width="33%" height="64" align="top" alt="VS Code" /></a>
+  <img src="./vscode.svg" width="33%" height="64" align="top" alt="VS Code coding status and language" />
   <a href="https://www.last.fm/user/hiraken0427"><img src="./apple-music.svg" width="33.825%" height="64" align="top" alt="Apple Music · Latest track on Last.fm" /></a>
 </p>
 
